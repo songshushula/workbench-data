@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-01T21:19:49+08:00",
-  "date": "2026-12-01",
+  "generated_at": "2026-12-03T03:24:59+08:00",
+  "date": "2026-12-03",
   "count": 10,
   "feeds": [
     {
@@ -12,6 +12,38 @@
     }
   ],
   "items": [
+    {
+      "title": "一日一技｜在 Windows 11 上手动启用新版搜索和运行对话框",
+      "url": "https://sspai.com/post/119918",
+      "published": "2026-12-02T17:31:00+08:00",
+      "summary": "告新版运行对话框和新版搜索即将推送，但如果你不打算等…… 查看全文",
+      "author": "少数派",
+      "platform": "少数派"
+    },
+    {
+      "title": "入门到精通：从今天开始成为感冒专家",
+      "url": "https://sspai.com/post/84574",
+      "published": "2026-12-02T14:55:00+08:00",
+      "summary": "感冒，这个看似微不足道的小病，似乎却成了人类和疾病斗争的缩影。 查看全文",
+      "author": "少数派",
+      "platform": "少数派"
+    },
+    {
+      "title": "久违的金属机身，重回 6 英寸的便携感受：Kindle 2026 体验",
+      "url": "https://sspai.com/post/119867",
+      "published": "2026-12-02T11:37:05+08:00",
+      "summary": "2026年，亚马逊对Kindle产品线进行了新一轮更新，包括Kindle、KindlePaperwhite和KindleColorsoft。其中最吸引我的，是Kindle基础产品线新增的32GB铝金属 ... 查看全文",
+      "author": "少数派",
+      "platform": "少数派"
+    },
+    {
+      "title": "派早报：影石发布 Ace Pro 3、Google 调整 Antigravity 用户条款等",
+      "url": "https://sspai.com/post/119902",
+      "published": "2026-12-02T08:56:16+08:00",
+      "summary": "123 云盘调整免费下载流量，Meta 推出 Muse Charm 等。 查看全文",
+      "author": "少数派",
+      "platform": "少数派"
+    },
     {
       "title": "社区速递 168｜PITAKA 手机壳、苹果年度打分与双十一退烧",
       "url": "https://sspai.com/post/119862",
@@ -37,14 +69,6 @@
       "platform": "少数派"
     },
     {
-      "title": "派早报：英伟达扩大国家安全与出口管制合规措施等",
-      "url": "https://sspai.com/post/119840",
-      "published": "2026-12-01T08:21:28+08:00",
-      "summary": "少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买少数派iOS客户端现已适配iPhoneDuo。下载看看 ... 查看全文",
-      "author": "少数派",
-      "platform": "少数派"
-    },
-    {
       "title": "派评 | 近期值得关注的 App",
       "url": "https://sspai.com/post/119811",
       "published": "2026-11-30T17:47:40+08:00",
@@ -64,30 +88,6 @@
       "title": "从「存起来」到「跑起来」：如何用 AI 卡片工作台盘活你的旧笔记？",
       "url": "https://sspai.com/post/119669",
       "published": "2026-11-30T14:57:52+08:00",
-      "summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ... 查看全文",
-      "author": "少数派",
-      "platform": "少数派"
-    },
-    {
-      "title": "思维导图：要自己「画」，不要「读」别人的",
-      "url": "https://sspai.com/post/119533",
-      "published": "2026-11-30T11:13:36+08:00",
-      "summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ... 查看全文",
-      "author": "少数派",
-      "platform": "少数派"
-    },
-    {
-      "title": "派早报：Anthropic 否认 Claude 故意破坏行为",
-      "url": "https://sspai.com/post/119766",
-      "published": "2026-11-30T07:29:35+08:00",
-      "summary": "Anthropic 否认 Claude 故意破坏行为 OpenAI 反诉苹果窃密 SpaceX 与特斯拉接近达成合并 华为以特朗普命名总部走廊 Starlink 限速制约乌军无人机作战 多家电动自行车企业被约谈要求妥善处理退车 看看就行的简讯 少数派的近期动态 你可能错过的好文章 查看全文",
-      "author": "少数派",
-      "platform": "少数派"
-    },
-    {
-      "title": "ArcZip：更关心「下一步」的解压工具",
-      "url": "https://sspai.com/post/119133",
-      "published": "2026-11-29T15:54:33+08:00",
       "summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ... 查看全文",
       "author": "少数派",
       "platform": "少数派"
