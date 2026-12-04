@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T06:59:52+08:00",
+  "generated_at": "2026-12-04T20:14:40+08:00",
   "date": "2026-12-04",
   "count": 10,
   "feeds": [
@@ -12,6 +12,38 @@
     }
   ],
   "items": [
+    {
+      "title": "本周看什么 | 最近值得一看的 9 部作品",
+      "url": "https://sspai.com/post/120038",
+      "published": "2026-12-04T18:39:05+08:00",
+      "summary": "☕️TL;DR近期佳作推荐：[电影]辩护倒数、[法剧]保罗、[动画]愚者之夜、[电影]每时每刻、[纪录片]泰森、[纪录片]马修·派瑞：老友最后的传记、🔦[纪录片]守护解放西·传承季、[真人秀]只是异性 ... 查看全文",
+      "author": "少数派",
+      "platform": "少数派"
+    },
+    {
+      "title": "怀旧手记｜惠普 OmniBook 900B：1999 年的美系轻薄笔记本",
+      "url": "https://sspai.com/post/119145",
+      "published": "2026-12-04T14:48:59+08:00",
+      "summary": "为什么绝大部分人，包括我对于惠普早期的笔记本印象几乎都是 Evo、NX、NC 呢？惠普自家的 OmniBook 系列在「千禧年」之后哪去了？ 查看全文",
+      "author": "少数派",
+      "platform": "少数派"
+    },
+    {
+      "title": "为了不让阅读输给短视频，我做了「每次只读 100 字」的阅读器",
+      "url": "https://sspai.com/post/119956",
+      "published": "2026-12-04T11:06:19+08:00",
+      "summary": "为什么阅读总是输给短视频我曾经多次在刷短视频刷到疲倦时问自己，如果今天拿一本书来读，哪怕只读一页，会怎么样。我也不止一次在社交媒体上刷到这样的帖子：一边沉迷短视频，一边又反思自己为什么不能少刷一点。短 ... 查看全文",
+      "author": "少数派",
+      "platform": "少数派"
+    },
+    {
+      "title": "派早报：微信适配液态玻璃和 iPhone Duo 等",
+      "url": "https://sspai.com/post/119998",
+      "published": "2026-12-04T08:30:36+08:00",
+      "summary": "Apple 公布 2026 年度应用榜单，OpenAI 的近期动态等。 查看全文",
+      "author": "少数派",
+      "platform": "少数派"
+    },
     {
       "title": "又一年 App Store Awards 年度应用揭晓，我们和获奖开发者聊了聊",
       "url": "https://sspai.com/post/119984",
@@ -57,38 +89,6 @@
       "url": "https://sspai.com/post/84574",
       "published": "2026-12-02T14:55:00+08:00",
       "summary": "感冒，这个看似微不足道的小病，似乎却成了人类和疾病斗争的缩影。 查看全文",
-      "author": "少数派",
-      "platform": "少数派"
-    },
-    {
-      "title": "久违的金属机身，重回 6 英寸的便携感受：Kindle 2026 体验",
-      "url": "https://sspai.com/post/119867",
-      "published": "2026-12-02T11:37:05+08:00",
-      "summary": "2026年，亚马逊对Kindle产品线进行了新一轮更新，包括Kindle、KindlePaperwhite和KindleColorsoft。其中最吸引我的，是Kindle基础产品线新增的32GB铝金属 ... 查看全文",
-      "author": "少数派",
-      "platform": "少数派"
-    },
-    {
-      "title": "派早报：影石发布 Ace Pro 3、Google 调整 Antigravity 用户条款等",
-      "url": "https://sspai.com/post/119902",
-      "published": "2026-12-02T08:56:16+08:00",
-      "summary": "123 云盘调整免费下载流量，Meta 推出 Muse Charm 等。 查看全文",
-      "author": "少数派",
-      "platform": "少数派"
-    },
-    {
-      "title": "社区速递 168｜PITAKA 手机壳、苹果年度打分与双十一退烧",
-      "url": "https://sspai.com/post/119862",
-      "published": "2026-12-01T17:08:45+08:00",
-      "summary": "除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ... 查看全文",
-      "author": "少数派",
-      "platform": "少数派"
-    },
-    {
-      "title": "往返日本数次，这是我的东京购物地图",
-      "url": "https://sspai.com/post/119848",
-      "published": "2026-12-01T15:00:00+08:00",
-      "summary": "Hello Tokyo，下次我再带着空行李与你相见。 查看全文",
       "author": "少数派",
       "platform": "少数派"
     }
