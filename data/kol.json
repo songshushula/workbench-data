@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-05T13:26:03+08:00",
-  "date": "2026-12-05",
+  "generated_at": "2026-12-06T13:01:34+08:00",
+  "date": "2026-12-06",
   "count": 10,
   "feeds": [
     {
@@ -12,6 +12,22 @@
     }
   ],
   "items": [
+    {
+      "title": "具透 Plus：向后量子密码学的提前迁移；Android 生态推进侧载应用身份验证",
+      "url": "https://sspai.com/prime/story/inside-release-notes-261205",
+      "published": "2026-12-05T17:01:11+08:00",
+      "summary": "[......] 查看全文 本文为会员文章，出自 《单篇文章》 ，订阅后可阅读全文。",
+      "author": "少数派",
+      "platform": "少数派"
+    },
+    {
+      "title": "浏览器扩展合集：实用而有趣的浏览器扩展，我们又为你找到了这 7 款",
+      "url": "https://sspai.com/post/120053",
+      "published": "2026-12-05T15:57:37+08:00",
+      "summary": "我们又为你搜集了 7 款值得一试的浏览器扩展，其中既有派友自荐和社区分享的小工具，也有最近冒头的新面孔。 查看全文",
+      "author": "少数派",
+      "platform": "少数派"
+    },
     {
       "title": "本周看什么 | 最近值得一看的 9 部作品",
       "url": "https://sspai.com/post/120038",
@@ -73,22 +89,6 @@
       "url": "https://sspai.com/post/119930",
       "published": "2026-12-03T07:35:33+08:00",
       "summary": "OpenAI 推出 GPT-6.2 Cyber 网络安全模型、Wine 原生支持 Apple Silicon 等。 查看全文",
-      "author": "少数派",
-      "platform": "少数派"
-    },
-    {
-      "title": "一日一技｜在 Windows 11 上手动启用新版搜索和运行对话框",
-      "url": "https://sspai.com/post/119918",
-      "published": "2026-12-02T17:31:00+08:00",
-      "summary": "告新版运行对话框和新版搜索即将推送，但如果你不打算等…… 查看全文",
-      "author": "少数派",
-      "platform": "少数派"
-    },
-    {
-      "title": "入门到精通：从今天开始成为感冒专家",
-      "url": "https://sspai.com/post/84574",
-      "published": "2026-12-02T14:55:00+08:00",
-      "summary": "感冒，这个看似微不足道的小病，似乎却成了人类和疾病斗争的缩影。 查看全文",
       "author": "少数派",
       "platform": "少数派"
     }
