@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-06T13:01:34+08:00",
-  "date": "2026-12-06",
+  "generated_at": "2026-12-07T13:27:22+08:00",
+  "date": "2026-12-07",
   "count": 10,
   "feeds": [
     {
@@ -12,6 +12,30 @@
     }
   ],
   "items": [
+    {
+      "title": "LaunchOS：原生的启动台，给念旧的你",
+      "url": "https://sspai.com/post/103701",
+      "published": "2026-12-07T10:32:45+08:00",
+      "summary": "LaunchOS 是一个专为 macOS 26 及以上研发的启动台替代产品，可以通过它找回近乎一模一样的原生旧版启动台的使用体验。 查看全文",
+      "author": "少数派",
+      "platform": "少数派"
+    },
+    {
+      "title": "派早报：特斯拉 FSD 在中国落地",
+      "url": "https://sspai.com/post/120108",
+      "published": "2026-12-07T07:28:19+08:00",
+      "summary": "特斯拉 FSD 在中国落地 黄仁勋在美国国会受到严厉质询 税务总局明确个人折价出售闲置物品无需缴纳个税 美国国家安全局考虑限制 AI 密码学研究 因应潜在安全风险，Chrome 宣布弃用 ECDSA P-256 证书 《咬文嚼字》发布 2026 年十大流行语 看看就行的简讯 少数派的近期动态 你可能错过的好文章 查看全文",
+      "author": "少数派",
+      "platform": "少数派"
+    },
+    {
+      "title": "OhMyShot：开源 CleanShot X 替代，一站式搞定常见需求",
+      "url": "https://sspai.com/post/119330",
+      "published": "2026-12-06T15:16:26+08:00",
+      "summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ... 查看全文",
+      "author": "少数派",
+      "platform": "少数派"
+    },
     {
       "title": "具透 Plus：向后量子密码学的提前迁移；Android 生态推进侧载应用身份验证",
       "url": "https://sspai.com/prime/story/inside-release-notes-261205",
@@ -65,30 +89,6 @@
       "url": "https://sspai.com/post/119984",
       "published": "2026-12-03T22:05:35+08:00",
       "summary": "又到年末，一年一度的2026年AppStoreAwards年度应用大奖如期而至。今年，中国大陆地区的AppStore编辑从19款入围作品中选出了五款，四个app奖项分属iPhone、iPad、Mac和 ... 查看全文",
-      "author": "少数派",
-      "platform": "少数派"
-    },
-    {
-      "title": "新玩意 257｜少数派的编辑们最近买了啥？",
-      "url": "https://sspai.com/post/119988",
-      "published": "2026-12-03T20:14:00+08:00",
-      "summary": "编注：很多读者都会好奇少数派的编辑们到底平时都「买了啥」。我们希望通过「编辑部的新玩意」介绍编辑部成员们最近在用的新奇产品，让他们自己来谈谈这些新玩意的使用体验究竟如何。内容声明：《新玩意》栏目如含有 ... 查看全文",
-      "author": "少数派",
-      "platform": "少数派"
-    },
-    {
-      "title": "Oura Ring 5 体验：一枚替代不了手表的戒指",
-      "url": "https://sspai.com/post/119957",
-      "published": "2026-12-03T12:01:31+08:00",
-      "summary": "设备换了一代又一代，真正决定生活走向的，始终还是屏幕之外的我自己。 查看全文",
-      "author": "少数派",
-      "platform": "少数派"
-    },
-    {
-      "title": "派早报：PICO 发布旗舰 MR 头显 Space Pro、富士推出 X-T6 相机等",
-      "url": "https://sspai.com/post/119930",
-      "published": "2026-12-03T07:35:33+08:00",
-      "summary": "OpenAI 推出 GPT-6.2 Cyber 网络安全模型、Wine 原生支持 Apple Silicon 等。 查看全文",
       "author": "少数派",
       "platform": "少数派"
     }
