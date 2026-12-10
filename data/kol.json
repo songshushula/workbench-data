@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-09T16:47:13+08:00",
-  "date": "2026-12-09",
+  "generated_at": "2026-12-10T20:17:16+08:00",
+  "date": "2026-12-10",
   "count": 10,
   "feeds": [
     {
@@ -12,6 +12,38 @@
     }
   ],
   "items": [
+    {
+      "title": "一日一技｜借 ESP8266 实现 NAS 远程开机",
+      "url": "https://sspai.com/post/117393",
+      "published": "2026-12-10T14:10:09+08:00",
+      "summary": "用 Cloudflare Worker 当外网按钮和状态机，用一块 ESP8266 当信使发 Wake-on-LAN。 查看全文",
+      "author": "少数派",
+      "platform": "少数派"
+    },
+    {
+      "title": "冬天也不用裹成球，这是你需要了解的冬季穿衣指南",
+      "url": "https://sspai.com/post/93614",
+      "published": "2026-12-10T11:32:51+08:00",
+      "summary": "你必须要知道的秋衣外穿和 ECWCS 穿衣系统的细节。 查看全文",
+      "author": "少数派",
+      "platform": "少数派"
+    },
+    {
+      "title": "派早报：OpenAI 推出 Dots 专属邮箱、Meta 发布新模型等",
+      "url": "https://sspai.com/post/120288",
+      "published": "2026-12-10T08:15:46+08:00",
+      "summary": "字节扣子将更名为 TRAE 轻量版、昆仑万维发布全球首个全音频一体化模型 SkyAudio 等。 查看全文",
+      "author": "少数派",
+      "platform": "少数派"
+    },
+    {
+      "title": "大公司怎么用 Mac？聊聊我们在 Apple at Work 看到的新玩法",
+      "url": "https://sspai.com/post/120244",
+      "published": "2026-12-09T17:30:00+08:00",
+      "summary": "在近期举行的一场AppleatWork活动上，咖啡品牌三顿半向我们讲起了一件看似简单的事：在品牌发起的回收咖啡空罐的长期计划「返航计划」中，如何数清从用户手中回收上来的咖啡空罐。不过，三顿半的咖啡空罐 ... 查看全文",
+      "author": "少数派",
+      "platform": "少数派"
+    },
     {
       "title": "当一套操作系统走上大众晚会，看鸿蒙一亿数字背后的人与事",
       "url": "https://sspai.com/post/120224",
@@ -57,38 +89,6 @@
       "url": "https://sspai.com/post/120065",
       "published": "2026-12-08T11:09:47+08:00",
       "summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ... 查看全文",
-      "author": "少数派",
-      "platform": "少数派"
-    },
-    {
-      "title": "派早报：英国政府将于明年五月启动社交平台未成年人禁令等",
-      "url": "https://sspai.com/post/120177",
-      "published": "2026-12-08T08:15:21+08:00",
-      "summary": "少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买少数派iOS客户端现已适配iPhoneDuo。下载看看 ... 查看全文",
-      "author": "少数派",
-      "platform": "少数派"
-    },
-    {
-      "title": "派评 | 近期值得关注的 App",
-      "url": "https://sspai.com/post/120157",
-      "published": "2026-12-07T18:13:44+08:00",
-      "summary": ">下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰>实用、好用的正版软件，少数派为你呈现🚀 查看全文",
-      "author": "少数派",
-      "platform": "少数派"
-    },
-    {
-      "title": "工作多年后，还有必要再读一个硕士吗？",
-      "url": "https://sspai.com/post/120120",
-      "published": "2026-12-07T15:00:15+08:00",
-      "summary": "我对学生身份的一些想象，背后的代价可能远比我能承受的更大。 查看全文",
-      "author": "少数派",
-      "platform": "少数派"
-    },
-    {
-      "title": "LaunchOS：原生的启动台，给念旧的你",
-      "url": "https://sspai.com/post/103701",
-      "published": "2026-12-07T10:32:45+08:00",
-      "summary": "LaunchOS 是一个专为 macOS 26 及以上研发的启动台替代产品，可以通过它找回近乎一模一样的原生旧版启动台的使用体验。 查看全文",
       "author": "少数派",
       "platform": "少数派"
     }
