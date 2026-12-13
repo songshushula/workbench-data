@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T21:06:52+08:00",
-  "date": "2026-12-12",
+  "generated_at": "2026-12-13T18:58:15+08:00",
+  "date": "2026-12-13",
   "count": 10,
   "feeds": [
     {
@@ -12,6 +12,14 @@
     }
   ],
   "items": [
+    {
+      "title": "我们购买的设备，真的属于我们吗？一份来自普通消费者的观察报告",
+      "url": "https://sspai.com/post/118271",
+      "published": "2026-12-13T10:48:46+08:00",
+      "summary": "如果一台设备在物理上属于你，在软件和固件层面却始终由厂商决定你能做什么，那么你究竟拥有了这台设备的多少？ 查看全文",
+      "author": "少数派",
+      "platform": "少数派"
+    },
     {
       "title": "如何看待可穿戴设备给出的健康建议？",
       "url": "https://sspai.com/prime/story/how-credible-is-the-advice-from-wearable-devices",
@@ -81,14 +89,6 @@
       "url": "https://sspai.com/post/120288",
       "published": "2026-12-10T08:15:46+08:00",
       "summary": "字节扣子将更名为 TRAE 轻量版、昆仑万维发布全球首个全音频一体化模型 SkyAudio 等。 查看全文",
-      "author": "少数派",
-      "platform": "少数派"
-    },
-    {
-      "title": "大公司怎么用 Mac？聊聊我们在 Apple at Work 看到的新玩法",
-      "url": "https://sspai.com/post/120244",
-      "published": "2026-12-09T17:30:00+08:00",
-      "summary": "在近期举行的一场AppleatWork活动上，咖啡品牌三顿半向我们讲起了一件看似简单的事：在品牌发起的回收咖啡空罐的长期计划「返航计划」中，如何数清从用户手中回收上来的咖啡空罐。不过，三顿半的咖啡空罐 ... 查看全文",
       "author": "少数派",
       "platform": "少数派"
     }
