@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T18:58:15+08:00",
-  "date": "2026-12-13",
+  "generated_at": "2026-12-14T19:45:54+08:00",
+  "date": "2026-12-14",
   "count": 10,
   "feeds": [
     {
@@ -12,6 +12,38 @@
     }
   ],
   "items": [
+    {
+      "title": "派评 | 近期值得关注的 App",
+      "url": "https://sspai.com/post/120675",
+      "published": "2026-12-14T17:40:50+08:00",
+      "summary": ">下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰>实用、好用的正版软件，少数派为你呈现🚀 查看全文",
+      "author": "少数派",
+      "platform": "少数派"
+    },
+    {
+      "title": "从 iPhone Duo 到触摸屏 Mac，听开发者聊 Apple 游戏体验",
+      "url": "https://sspai.com/post/120661",
+      "published": "2026-12-14T16:12:46+08:00",
+      "summary": "在iPhone、iPad和Mac这些屏幕尺寸、交互方式各不相同的设备上玩游戏，体验上有什么区别？最近，我们有机会体验到了几款国内外开发商出品的游戏，其中不少还专门为iPhoneDuo做了适配。借着这个 ... 查看全文",
+      "author": "少数派",
+      "platform": "少数派"
+    },
+    {
+      "title": "不靠摆拍留住氛围，vivo S70 旗舰版用「光」重塑人像质感",
+      "url": "https://sspai.com/post/120610",
+      "published": "2026-12-14T10:00:14+08:00",
+      "summary": "常年与王家卫合作的摄影指导杜可风，在接受《FilmandDigitalTimes》采访时，把灯光比作空间里的「风水」，他认为光线是最容易操控的元素，可以用来营造舒适感，而演员一旦因此和空间有了默契，动 ... 查看全文",
+      "author": "少数派",
+      "platform": "少数派"
+    },
+    {
+      "title": "派早报：民航局将充电宝 3C 要求扩大到境内始发国际航班",
+      "url": "https://sspai.com/post/120643",
+      "published": "2026-12-14T07:31:44+08:00",
+      "summary": "民航局将充电宝 3C 要求扩大到境内始发国际航班 OpenAI 发布 GPT-6.3 Astra TGA 2026 奖项公布 澳大利亚青少年社交媒体禁令实施半年效果不佳 闲鱼禁售境外大模型账号及境内外 API、Token 中转服务 苹果计划在 2027 年全面更新产品线 看看就行的简讯 少数派的近期动态 你可能错过的好文章 查看全文",
+      "author": "少数派",
+      "platform": "少数派"
+    },
     {
       "title": "我们购买的设备，真的属于我们吗？一份来自普通消费者的观察报告",
       "url": "https://sspai.com/post/118271",
@@ -57,38 +89,6 @@
       "url": "https://sspai.com/post/118462",
       "published": "2026-12-11T10:45:51+08:00",
       "summary": "人会选择最省力的路径。那时，不仅是 AI 的工作原理，连 AI 的工作产出本身，也将变成「黑箱」。 查看全文",
-      "author": "少数派",
-      "platform": "少数派"
-    },
-    {
-      "title": "派早报：小米推出多款新品等",
-      "url": "https://sspai.com/post/120372",
-      "published": "2026-12-11T08:43:14+08:00",
-      "summary": "大上科技发布彩色墨水屏手机投屏器 Link2C 等。 查看全文",
-      "author": "少数派",
-      "platform": "少数派"
-    },
-    {
-      "title": "一日一技｜借 ESP8266 实现 NAS 远程开机",
-      "url": "https://sspai.com/post/117393",
-      "published": "2026-12-10T14:10:09+08:00",
-      "summary": "用 Cloudflare Worker 当外网按钮和状态机，用一块 ESP8266 当信使发 Wake-on-LAN。 查看全文",
-      "author": "少数派",
-      "platform": "少数派"
-    },
-    {
-      "title": "冬天也不用裹成球，这是你需要了解的冬季穿衣指南",
-      "url": "https://sspai.com/post/93614",
-      "published": "2026-12-10T11:32:51+08:00",
-      "summary": "你必须要知道的秋衣外穿和 ECWCS 穿衣系统的细节。 查看全文",
-      "author": "少数派",
-      "platform": "少数派"
-    },
-    {
-      "title": "派早报：OpenAI 推出 Dots 专属邮箱、Meta 发布新模型等",
-      "url": "https://sspai.com/post/120288",
-      "published": "2026-12-10T08:15:46+08:00",
-      "summary": "字节扣子将更名为 TRAE 轻量版、昆仑万维发布全球首个全音频一体化模型 SkyAudio 等。 查看全文",
       "author": "少数派",
       "platform": "少数派"
     }
