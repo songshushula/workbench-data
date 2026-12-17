@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T18:41:34+08:00",
-  "date": "2026-12-16",
+  "generated_at": "2026-12-17T12:00:38+08:00",
+  "date": "2026-12-17",
   "count": 10,
   "feeds": [
     {
@@ -12,6 +12,14 @@
     }
   ],
   "items": [
+    {
+      "title": "派早报：Google 发布决策模型 Gemini Decision 2 等",
+      "url": "https://sspai.com/post/120876",
+      "published": "2026-12-17T08:40:09+08:00",
+      "summary": "字节跳动发布新款模型、微软推出多款小型 AI 模型等。 查看全文",
+      "author": "少数派",
+      "platform": "少数派"
+    },
     {
       "title": "有关后量子加密，你值得了解的这些事",
       "url": "https://sspai.com/prime/story/post-quantum-migration-under-the-hood",
@@ -73,14 +81,6 @@
       "url": "https://sspai.com/post/118404",
       "published": "2026-12-15T10:45:02+08:00",
       "summary": "iOS 27.3 Beta 带来了姗姗来迟的国行版 Apple 智能，这些细节你值得了解。 查看全文",
-      "author": "少数派",
-      "platform": "少数派"
-    },
-    {
-      "title": "派早报：vivo 发布 vivo S70 系列新机等",
-      "url": "https://sspai.com/post/120722",
-      "published": "2026-12-15T08:20:30+08:00",
-      "summary": "少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买你可能错过的文章不靠摆拍留住氛围，vivoS70旗舰版 ... 查看全文",
       "author": "少数派",
       "platform": "少数派"
     },
