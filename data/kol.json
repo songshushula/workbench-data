@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T12:00:38+08:00",
-  "date": "2026-12-17",
+  "generated_at": "2026-12-18T11:23:53+08:00",
+  "date": "2026-12-18",
   "count": 10,
   "feeds": [
     {
@@ -12,6 +12,46 @@
     }
   ],
   "items": [
+    {
+      "title": "派早报：富士 X-T6 相机正式开售、大疆发布 Osmo Mobile 9 手机云台等",
+      "url": "https://sspai.com/post/120954",
+      "published": "2026-12-18T08:47:22+08:00",
+      "summary": "Anthropic 与 Arm 合作推进 MHS 标准、一加发布 Turbo 7 系列等。 查看全文",
+      "author": "少数派",
+      "platform": "少数派"
+    },
+    {
+      "title": "你的隐私你做主，所有人都应该知道的 iPhone 隐私保护技巧",
+      "url": "https://sspai.com/post/99910",
+      "published": "2026-12-17T17:18:05+08:00",
+      "summary": "这篇文章整理了一些能够让你更好地保护 iPhone 数据和隐私安全的技巧，希望能对你有所帮助。 查看全文",
+      "author": "少数派",
+      "platform": "少数派"
+    },
+    {
+      "title": "淘宝开店两年多，我开始用 AI 打理自己的生意",
+      "url": "https://sspai.com/post/120090",
+      "published": "2026-12-17T14:16:18+08:00",
+      "summary": "夫妻兼职开店的第三年，我们不仅对经营有了更成熟的理解，也开始借助 AI 更从容地应对各种困难。 查看全文",
+      "author": "少数派",
+      "platform": "少数派"
+    },
+    {
+      "title": "趁着年底，我们把几款复古周边做成了盲盒",
+      "url": "https://sspai.com/post/120850",
+      "published": "2026-12-17T12:24:13+08:00",
+      "summary": "如果你经常逛少数派的商城，或许会发现，我们对上个世纪的电子产品有些偏爱。过去几年里，我们陆续把初代Macintosh做成了充电器，把BB机做成了移动电源，今年又和飞傲一起，做了一台能放在桌上听唱片的C ... 查看全文",
+      "author": "少数派",
+      "platform": "少数派"
+    },
+    {
+      "title": "日记 App 的文艺复兴：一本有触感、可以翻动的数字手账",
+      "url": "https://sspai.com/post/120537",
+      "published": "2026-12-17T11:30:39+08:00",
+      "summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ... 查看全文",
+      "author": "少数派",
+      "platform": "少数派"
+    },
     {
       "title": "派早报：Google 发布决策模型 Gemini Decision 2 等",
       "url": "https://sspai.com/post/120876",
@@ -49,46 +89,6 @@
       "url": "https://sspai.com/post/120800",
       "published": "2026-12-16T09:30:35+08:00",
       "summary": "Google 发布 Lyria 4 音乐模型，iPhone 国行上线地震预警通知等。 查看全文",
-      "author": "少数派",
-      "platform": "少数派"
-    },
-    {
-      "title": "社区速递 170｜雅西卡旁轴相机、米奇胶卷抱枕毯与入冬宅家好物",
-      "url": "https://sspai.com/post/120727",
-      "published": "2026-12-15T17:03:00+08:00",
-      "summary": "除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ... 查看全文",
-      "author": "少数派",
-      "platform": "少数派"
-    },
-    {
-      "title": "具透 | 国行 Apple 智能、iPhone Duo 面部解锁…… iOS 27.3 值得关注的新特性",
-      "url": "https://sspai.com/post/120587",
-      "published": "2026-12-15T15:37:45+08:00",
-      "summary": "如果你一直在等国行Apple智能上线，那么今天凌晨推送的iOS27.3，可能是今年下半年最值得你关注的一次系统更新。除了国行Apple智能终于落地，在iOS27.2测试期间短暂露面又被撤回的新版健康A ... 查看全文",
-      "author": "少数派",
-      "platform": "少数派"
-    },
-    {
-      "title": "这个跨年夜，来贵阳和科技一起过节",
-      "url": "https://sspai.com/post/120730",
-      "published": "2026-12-15T11:57:18+08:00",
-      "summary": "今年年末，由贵阳阿云朵仓（AYDC）发起，少数派、节庆系统设计团队nńñ、舞台现场体验设计团队「响AHEM」联合共创2026–2027跨年企划「盛筵将至FEASTINCOMING」。这次聚会你不会看到 ... 查看全文",
-      "author": "少数派",
-      "platform": "少数派"
-    },
-    {
-      "title": "国行 Apple 智能正式发布：这些功能已经准备好",
-      "url": "https://sspai.com/post/118404",
-      "published": "2026-12-15T10:45:02+08:00",
-      "summary": "iOS 27.3 Beta 带来了姗姗来迟的国行版 Apple 智能，这些细节你值得了解。 查看全文",
-      "author": "少数派",
-      "platform": "少数派"
-    },
-    {
-      "title": "派评 | 近期值得关注的 App",
-      "url": "https://sspai.com/post/120675",
-      "published": "2026-12-14T17:40:50+08:00",
-      "summary": ">下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰>实用、好用的正版软件，少数派为你呈现🚀 查看全文",
       "author": "少数派",
       "platform": "少数派"
     }
