@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-21T11:20:29+08:00",
-  "date": "2026-12-21",
+  "generated_at": "2026-12-22T12:58:15+08:00",
+  "date": "2026-12-22",
   "count": 10,
   "feeds": [
     {
@@ -12,6 +12,46 @@
     }
   ],
   "items": [
+    {
+      "title": "回顾 2026 这一年，我的远程工作、开源与商业化",
+      "url": "https://sspai.com/post/121051",
+      "published": "2026-12-22T11:04:09+08:00",
+      "summary": "我时常在想，AI 时代，到底是人决定了上限，还是 AI 决定了上限？ 查看全文",
+      "author": "少数派",
+      "platform": "少数派"
+    },
+    {
+      "title": "派早报：OpenAI 推出 Voyager 计划与 GPT-Ada 等",
+      "url": "https://sspai.com/post/121210",
+      "published": "2026-12-22T08:17:49+08:00",
+      "summary": "少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买你可能错过的文章一起盘算盘算，2026到底哪家盘划算？ ... 查看全文",
+      "author": "少数派",
+      "platform": "少数派"
+    },
+    {
+      "title": "派评 | 近期值得关注的 App",
+      "url": "https://sspai.com/post/121178",
+      "published": "2026-12-21T17:29:33+08:00",
+      "summary": ">下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰>实用、好用的正版软件，少数派为你呈现🚀 查看全文",
+      "author": "少数派",
+      "platform": "少数派"
+    },
+    {
+      "title": "尽管只有 70% 接近我理想中的样子，但依然是我又美又好住的家",
+      "url": "https://sspai.com/post/120733",
+      "published": "2026-12-21T14:57:33+08:00",
+      "summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ... 查看全文",
+      "author": "少数派",
+      "platform": "少数派"
+    },
+    {
+      "title": "一起盘算盘算，2026 到底哪家盘划算？",
+      "url": "https://sspai.com/post/121117",
+      "published": "2026-12-21T11:30:00+08:00",
+      "summary": "今天花出去的 1 块钱，在谁家买更实在、谁家又能玩出不同的花样？ 查看全文",
+      "author": "少数派",
+      "platform": "少数派"
+    },
     {
       "title": "派早报：Anthropic 宣布扩大 Claude 安全限制",
       "url": "https://sspai.com/post/121121",
@@ -49,46 +89,6 @@
       "url": "https://sspai.com/post/120995",
       "published": "2026-12-18T17:41:08+08:00",
       "summary": "☕️TL;DR近期佳作推荐：[韩剧]梦响年代、[电影]沧海琴声、[电影]戴高乐之战：淬炼时代、[韩剧]好搭档2、[美剧]好女儿、[台剧]我们的蓝调时光、[英剧]我是海伦、[真人秀]钢铁女人团3、[综艺 ... 查看全文",
-      "author": "少数派",
-      "platform": "少数派"
-    },
-    {
-      "title": "具透 Plus：近期你可能感兴趣的小众硬件和外设",
-      "url": "https://sspai.com/prime/story/inside-release-notes-261218",
-      "published": "2026-12-18T16:08:34+08:00",
-      "summary": "iPhone13mini，现（拟）以Android提供考验小屏手机党诚意的时刻（又）到了。2022年，因为找不到合适的屏幕供应商，Pebble创始人EricMigicovsky提出的SmallAndr ... 查看全文 本文为会员文章，出自 《单篇文章》 ，订阅后可阅读全文。",
-      "author": "少数派",
-      "platform": "少数派"
-    },
-    {
-      "title": "受够了在隐私和手感之间做选择，我自己做了款 iOS 输入法：Lokey",
-      "url": "https://sspai.com/post/119798",
-      "published": "2026-12-18T14:53:18+08:00",
-      "summary": "Lokey 是一款主打离线输入的 iOS 中文输入法，在尽可能还原原生键盘手感的同时，支持自定义词库、本地纠错和多种拼音输入方案。 查看全文",
-      "author": "少数派",
-      "platform": "少数派"
-    },
-    {
-      "title": "11月音乐精选：听这6张专辑，开启新的缘分",
-      "url": "https://sspai.com/post/120946",
-      "published": "2026-12-18T10:48:49+08:00",
-      "summary": "编者注：2026年我们将重启少数派音乐推荐栏目FM3.14，特邀资深音乐从业者及爱好者为大家推荐优质的华语独立、流行音乐，今年我们也很荣幸邀请到老朋友飞傲，为本栏目冠名。飞傲目前拥有品牌以音乐发烧友为 ... 查看全文",
-      "author": "少数派",
-      "platform": "少数派"
-    },
-    {
-      "title": "派早报：富士 X-T6 相机正式开售、大疆发布 Osmo Mobile 9 手机云台等",
-      "url": "https://sspai.com/post/120954",
-      "published": "2026-12-18T08:47:22+08:00",
-      "summary": "Anthropic 与 Arm 合作推进 MHS 标准、一加发布 Turbo 7 系列等。 查看全文",
-      "author": "少数派",
-      "platform": "少数派"
-    },
-    {
-      "title": "你的隐私你做主，所有人都应该知道的 iPhone 隐私保护技巧",
-      "url": "https://sspai.com/post/99910",
-      "published": "2026-12-17T17:18:05+08:00",
-      "summary": "这篇文章整理了一些能够让你更好地保护 iPhone 数据和隐私安全的技巧，希望能对你有所帮助。 查看全文",
       "author": "少数派",
       "platform": "少数派"
     }
