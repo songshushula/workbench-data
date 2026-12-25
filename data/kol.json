@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24T12:19:01+08:00",
-  "date": "2026-12-24",
+  "generated_at": "2026-12-25T11:58:57+08:00",
+  "date": "2026-12-25",
   "count": 10,
   "feeds": [
     {
@@ -12,6 +12,38 @@
     }
   ],
   "items": [
+    {
+      "title": "怀旧手记 | WorkPad 与 Handspring：此 Palm 非彼 Palm",
+      "url": "https://sspai.com/post/119962",
+      "published": "2026-12-25T10:24:53+08:00",
+      "summary": "这期我想和大家分享两台我最近入手的 Palm OS 设备：IBM WorkPad 30C 与 Handspring Visor Prism。 查看全文",
+      "author": "少数派",
+      "platform": "少数派"
+    },
+    {
+      "title": "派早报：腾讯混元发布 Hy4.1 flash 模型等",
+      "url": "https://sspai.com/post/121513",
+      "published": "2026-12-25T08:49:03+08:00",
+      "summary": "智谱开源 GLM-5.4 AI 模型。OpenAI 升级 ChatGPT 与 Codex 声音生成能力等 查看全文",
+      "author": "少数派",
+      "platform": "少数派"
+    },
+    {
+      "title": "30 岁开始的养老计划，为了 80 岁还能独立拉屎",
+      "url": "https://sspai.com/post/121231",
+      "published": "2026-12-24T17:30:00+08:00",
+      "summary": "我想了半天，觉得无论如何，得能自己上厕所。 查看全文",
+      "author": "少数派",
+      "platform": "少数派"
+    },
+    {
+      "title": "给普通影迷的发行商入门：一部电影为什么有五个蓝光版本？",
+      "url": "https://sspai.com/post/121329",
+      "published": "2026-12-24T15:00:00+08:00",
+      "summary": "如果你想收藏一部电影的蓝光碟，却纠结于买哪一个版本，这篇文章将带你了解不同厂牌的蓝光碟。 查看全文",
+      "author": "少数派",
+      "platform": "少数派"
+    },
     {
       "title": "震惊瘫坐之余，我们如何思考 AI「神迹」",
       "url": "https://sspai.com/post/121024",
@@ -53,42 +85,10 @@
       "platform": "少数派"
     },
     {
-      "title": "派早报：《塞尔达传说》真人电影预告公布等",
-      "url": "https://sspai.com/post/121293",
-      "published": "2026-12-23T08:18:43+08:00",
-      "summary": "小米发布 REDMI Note 18 系列，华硕 ROG 发布 CES 2027 OLED 显示器等。 查看全文",
-      "author": "少数派",
-      "platform": "少数派"
-    },
-    {
       "title": "社区速递 171｜iPhone Duo、宜家星星灯与派友们的年度使用数据",
       "url": "https://sspai.com/post/121233",
       "published": "2026-12-22T17:03:00+08:00",
       "summary": "除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ... 查看全文",
-      "author": "少数派",
-      "platform": "少数派"
-    },
-    {
-      "title": "App+1｜lil babel：集不同语言的独特表达，建大同世界的小巴别塔",
-      "url": "https://sspai.com/post/120416",
-      "published": "2026-12-22T14:31:23+08:00",
-      "summary": "在这个遍地大模型、追求大结果的大时代，我希望用小小的方式建造一座小小的巴别塔。 查看全文",
-      "author": "少数派",
-      "platform": "少数派"
-    },
-    {
-      "title": "回顾 2026 这一年，我的远程工作、开源与商业化",
-      "url": "https://sspai.com/post/121051",
-      "published": "2026-12-22T11:04:09+08:00",
-      "summary": "我时常在想，AI 时代，到底是人决定了上限，还是 AI 决定了上限？ 查看全文",
-      "author": "少数派",
-      "platform": "少数派"
-    },
-    {
-      "title": "派早报：OpenAI 推出 Voyager 计划与 GPT-Ada 等",
-      "url": "https://sspai.com/post/121210",
-      "published": "2026-12-22T08:17:49+08:00",
-      "summary": "少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买你可能错过的文章一起盘算盘算，2026到底哪家盘划算？ ... 查看全文",
       "author": "少数派",
       "platform": "少数派"
     }
