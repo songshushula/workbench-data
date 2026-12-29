@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-28T12:01:38+08:00",
-  "date": "2026-12-28",
+  "generated_at": "2026-12-29T13:24:55+08:00",
+  "date": "2026-12-29",
   "count": 10,
   "feeds": [
     {
@@ -12,6 +12,46 @@
     }
   ],
   "items": [
+    {
+      "title": "App+1｜LightLog：把信息和日志放进手机，给热爱胶片摄影的你",
+      "url": "https://sspai.com/post/120982",
+      "published": "2026-12-29T10:39:23+08:00",
+      "summary": "我原本只是想重新搞清楚「摄影」到底是怎么一回事。结果折腾了一圈，居然还整了个 App。 查看全文",
+      "author": "少数派",
+      "platform": "少数派"
+    },
+    {
+      "title": "派早报：Anthropic 被发现在 Claude 客户端中内置设备扫描模组等",
+      "url": "https://sspai.com/post/121835",
+      "published": "2026-12-29T08:26:12+08:00",
+      "summary": "少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买你可能错过的文章一日一技|用BetterTouchTo ... 查看全文",
+      "author": "少数派",
+      "platform": "少数派"
+    },
+    {
+      "title": "派评 | 近期值得关注的 App",
+      "url": "https://sspai.com/post/121804",
+      "published": "2026-12-28T18:03:12+08:00",
+      "summary": ">下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰>实用、好用的正版软件，少数派为你呈现🚀 查看全文",
+      "author": "少数派",
+      "platform": "少数派"
+    },
+    {
+      "title": "教育的新目标，绝不是换套题来做",
+      "url": "https://sspai.com/post/121710",
+      "published": "2026-12-28T14:14:15+08:00",
+      "summary": "去感受另一种教育，去成就另一种人。 查看全文",
+      "author": "少数派",
+      "platform": "少数派"
+    },
+    {
+      "title": "一日一技 | 用 BetterTouchTool 让双 Mac 跨屏共享触控板手势",
+      "url": "https://sspai.com/post/121230",
+      "published": "2026-12-28T11:33:59+08:00",
+      "summary": "突破通用控制限制，让三指手势也能传递。 查看全文",
+      "author": "少数派",
+      "platform": "少数派"
+    },
     {
       "title": "派早报：国补带动销售超 2.4 万亿，将优化实施机制",
       "url": "https://sspai.com/post/121734",
@@ -49,46 +89,6 @@
       "url": "https://sspai.com/post/121353",
       "published": "2026-12-25T15:00:00+08:00",
       "summary": "2026年夏天，我自工作以后第一次迎来「暑假」。于是，我盘算了一下剩余的航司积分，兑换了前往关西的机票，开始了在关西半个多月的旅居生活。这是第一次，我在没有任何目的和打卡计划的情况下，以闲散人员的身份 ... 查看全文",
-      "author": "少数派",
-      "platform": "少数派"
-    },
-    {
-      "title": "怀旧手记 | WorkPad 与 Handspring：此 Palm 非彼 Palm",
-      "url": "https://sspai.com/post/119962",
-      "published": "2026-12-25T10:24:53+08:00",
-      "summary": "这期我想和大家分享两台我最近入手的 Palm OS 设备：IBM WorkPad 30C 与 Handspring Visor Prism。 查看全文",
-      "author": "少数派",
-      "platform": "少数派"
-    },
-    {
-      "title": "派早报：腾讯混元发布 Hy4.1 flash 模型等",
-      "url": "https://sspai.com/post/121513",
-      "published": "2026-12-25T08:49:03+08:00",
-      "summary": "智谱开源 GLM-5.4 AI 模型。OpenAI 升级 ChatGPT 与 Codex 声音生成能力等 查看全文",
-      "author": "少数派",
-      "platform": "少数派"
-    },
-    {
-      "title": "30 岁开始的养老计划，为了 80 岁还能独立拉屎",
-      "url": "https://sspai.com/post/121231",
-      "published": "2026-12-24T17:30:00+08:00",
-      "summary": "我想了半天，觉得无论如何，得能自己上厕所。 查看全文",
-      "author": "少数派",
-      "platform": "少数派"
-    },
-    {
-      "title": "给普通影迷的发行商入门：一部电影为什么有五个蓝光版本？",
-      "url": "https://sspai.com/post/121329",
-      "published": "2026-12-24T15:00:00+08:00",
-      "summary": "如果你想收藏一部电影的蓝光碟，却纠结于买哪一个版本，这篇文章将带你了解不同厂牌的蓝光碟。 查看全文",
-      "author": "少数派",
-      "platform": "少数派"
-    },
-    {
-      "title": "震惊瘫坐之余，我们如何思考 AI「神迹」",
-      "url": "https://sspai.com/post/121024",
-      "published": "2026-12-24T11:08:02+08:00",
-      "summary": "祝你能找到内心当中的平和与安宁。 查看全文",
       "author": "少数派",
       "platform": "少数派"
     }
